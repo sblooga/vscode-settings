@@ -1,0 +1,46 @@
+{
+    // *** Paramètres Généraux de l'Éditeur ***
+    "editor.formatOnSave": true, // Active le formatage à l'enregistrement pour tous les types de fichiers (si un formateur est défini)
+    "editor.codeActionsOnSave": { // Utile pour des actions supplémentaires à l'enregistrement (ex: organiser les imports Python)
+        "source.organizeImports": "explicit"
+    },
+    "files.trimTrailingWhitespace": true, // Supprime les espaces en fin de ligne
+    "files.insertFinalNewline": true, // Ajoute une nouvelle ligne à la fin du fichier si elle n'existe pas
+
+    // *** Paramètres VS Code ***
+    "workbench.startupEditor": "none", // N'ouvre pas d'éditeur au démarrage
+    "workbench.colorTheme": "Default Dark Modern", // Thème sombre par défaut
+    "terminal.integrated.defaultProfile.windows": "PowerShell", // Utilise PowerShell par défaut dans le terminal intégré
+
+    // *** Configuration PowerShell ***
+    "[powershell]": {
+        "editor.defaultFormatter": "ms-vscode.powershell"
+    },
+    "powershell.codeFormatting.preset": "OTBS",
+    "powershell.codeFormatting.useCorrectCasing": true,
+    "powershell.codeFormatting.addWhitespaceAroundPipe": true,
+    "powershell.codeFormatting.trimWhitespaceAroundPipe": true,
+    "powershell.codeFormatting.pipelineIndentationStyle": "IncreaseIndentationAfterEveryPipeline",
+
+    // *** Configuration Python (Black Formatter) ***
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter"
+    },
+    "black-formatter.importStrategy": "useBundled", // Utilise la version de Black fournie avec l'extension
+    "black-formatter.args": [ // Arguments optionnels pour Black (ex: longueur de ligne)
+        "--line-length=88" // Longueur de ligne par défaut de Black, tu peux la modifier
+    ],
+
+    // *** Configuration Bash/Shell Script ***
+    "[shellscript]": {
+        "editor.defaultFormatter": "foxundermoon.shell-format"
+    },
+    "shellformat.flags": ["-i", "2", "-ci"], // Exemple d'arguments, à adapter si besoin via la doc de l'extension
+
+    // *** Configuration Prettier pour autres langages ***
+    "[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+    "[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+    "[html]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+    "[css]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+    "[json]": { "editor.defaultFormatter": "esbenp.prettier-vscode" }
+}
